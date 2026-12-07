@@ -1,5 +1,8 @@
 Before exploring Jinah Pak's Github...
 
+
+
+-----------------Under construction (you will see this game successfully work soon, but not right now!) -----------------------
 ## Why don't we play ✊✌️✋ first?
 
 Choose and click your bet below. Rock? Scissors? or.. Paper? 
