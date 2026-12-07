@@ -6,7 +6,7 @@ Before exploring Jinah Pak's Github...
 ## Why don't we play ✊✌️✋ first?
 
 Choose and click your bet below. Rock? Scissors? or.. Paper? 
-(It opens an issue, so just hit **Submit new issue** and I will show you here if you win the game!)
+(It opens an issue, so just hit **Submit new issue** and I will show you here if you won or lost the game!)
 
 [✊ Rock](https://github.com/JinahPak/JinahPak/issues/new?title=rps-rock&body=You%20chose%20Rock...)
 
